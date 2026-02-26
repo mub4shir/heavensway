@@ -32,7 +32,7 @@ const inter = localFont({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://yourdomain.com"),
+  metadataBase: new URL("https://heavensway.vercel.app"),
 
   title: {
     default: "Heavensway Travel",
