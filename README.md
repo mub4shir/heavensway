@@ -1,0 +1,94 @@
+Travel Agency Demo Website
+
+A modern travel agency demo website built to showcase clean UI/UX, destination-focused layouts, and a conversion-oriented user experience.
+This project is intended as a concept / portfolio demo for travel agencies and tourism-related businesses.
+
+🔗 Live demo:
+https://travelagency-demo.netlify.app/
+
+✨ Features
+
+Modern, travel-inspired UI design
+
+Fully responsive (desktop, tablet, mobile)
+
+Destinations & tour packages presentation
+
+Clear calls-to-action for inquiries and bookings
+
+Conversion-focused layout structure
+
+Optimized performance with Next.js
+
+Clean and scalable codebase
+
+🛠 Tech Stack
+
+Next.js (App Router)
+
+React
+
+TypeScript
+
+Tailwind CSS
+
+Next/font (Geist font)
+
+Deployed on Netlify
+
+🚀 Getting Started
+
+Clone the repository and install dependencies:
+
+npm install
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+
+
+Open http://localhost:3000
+ in your browser to view the project.
+
+You can start editing the main page here:
+
+app/page.tsx
+
+
+Changes are applied instantly with hot reload.
+
+🎯 Project Purpose
+
+This project was created as a demo concept to demonstrate how a modern, visually appealing, and user-friendly travel agency website can look and function.
+
+Key focus areas:
+
+Inspiring destinations & experiences
+
+Clear tour presentation
+
+Trust & credibility for users
+
+Smooth and intuitive navigation
+
+This is not a production booking system, but a design & development showcase.
+
+📦 Deployment
+
+The project can be easily deployed using:
+
+Netlify
+
+Vercel
+
+For deployment guidance, see:
+https://nextjs.org/docs/app/building-your-application/deploying
+
+📚 Learn More
+
+Next.js Documentation: https://nextjs.org/docs
+
+Learn Next.js: https://nextjs.org/learn
